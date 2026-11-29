@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-28T09:00:00+09:00",
+    "category": "기타 재테크 · 절세",
+    "categories": [
+      "절세",
+      "연금",
+      "재테크"
+    ],
+    "title": "연말 절세, 900만원부터 넣기 전에 생활비부터 계산하세요",
+    "excerpt": "국세청 기준 연금계좌 세액공제 한도와 연말 현금흐름 점검 순서를 정리합니다.",
+    "image": "/assets/images/thumbnail-pension-clock.svg",
+    "alt": "연금과 절세 계획을 표현한 시계 일러스트",
+    "url": "/posts/2026-11-28-pension-tax-credit-cashflow-check.html"
+  },
+  {
     "date": "2026-11-29T09:00:00+09:00",
     "category": "기타 재테크 · 절세",
     "categories": [
