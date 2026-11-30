@@ -1,17 +1,42 @@
 [
   {
-    "date": "2026-11-28T09:00:00+09:00",
+    "date": "2026-11-30T14:53:04.163100+09:00",
     "category": "기타 재테크 · 절세",
     "categories": [
-      "절세",
-      "연금",
-      "재테크"
+      "재테크 기초",
+      "절세"
     ],
-    "title": "연말 절세, 900만원부터 넣기 전에 생활비부터 계산하세요",
-    "excerpt": "국세청 기준 연금계좌 세액공제 한도와 연말 현금흐름 점검 순서를 정리합니다.",
-    "image": "/assets/images/thumbnail-pension-clock.svg",
-    "alt": "연금과 절세 계획을 표현한 시계 일러스트",
-    "url": "/posts/2026-11-28-pension-tax-credit-cashflow-check.html"
+    "title": "2026년 기준 국내 개인투자자를 위한 배당·이자 절세와 현금흐름 점검표",
+    "excerpt": "2026년 기준 국내에서 배당·이자 소득에 적용되는 기본세율과 분리과세 한도를 정리했습니다. 실제 계좌 기준 예상 세금과 세후 현금흐름을 계산하는 예시와 점검표를 제공합니다.",
+    "image": "/assets/images/fixed-costs-cover.jpg",
+    "alt": "고정비와 월간 예산을 점검하는 생활 금융 사진",
+    "url": "/posts/2026-11-30-korea-tax-efficient-cashflow-2026-checklist.html"
+  },
+  {
+    "date": "2026-11-30T14:53:04.163100+09:00",
+    "category": "해외주식 · 나스닥",
+    "categories": [
+      "해외주식",
+      "투자"
+    ],
+    "title": "2026-11-29 기준 나스닥 종합지수 마감 수준과 PER 점검 방법",
+    "excerpt": "미국 현지 2026-11-29(현지 거래일 기준 최근 마감) 나스닥 종합지수 수준과 PER를 활용한 점검 방법을 정리했습니다. 환율을 반영해 원화 기준 지수 체감폭을 계산하는 예시도 포함했습니다.",
+    "image": "/assets/images/nasdaq-cover.jpg",
+    "alt": "나스닥 기술주 시장을 분석하는 트레이딩 데스크 사진",
+    "url": "/posts/2026-11-30-nasdaq-2026-11-29-close-and-pe-check.html"
+  },
+  {
+    "date": "2026-11-30T14:53:04.163100+09:00",
+    "category": "국내주식 · 시장분석",
+    "categories": [
+      "국내주식",
+      "투자"
+    ],
+    "title": "2026-11-30 KOSPI 지수, 배당수익률과 밸류에이션 점검 체크리스트",
+    "excerpt": "2026년 11월 30일 종가 기준 KOSPI 지수와 배당·밸류에이션 지표를 정리했습니다. 현재 지수 수준에서 개인 투자자가 직접 해볼 수 있는 간단한 밸류에이션 점검 방법을 제시합니다.",
+    "image": "/assets/images/korean-stocks-cover.jpg",
+    "alt": "국내주식과 반도체 시장을 분석하는 금융 사진",
+    "url": "/posts/2026-11-30-kospi-2026-11-30-dividend-and-valuation-check.html"
   },
   {
     "date": "2026-11-29T09:00:00+09:00",
@@ -53,6 +78,20 @@
     "image": "/assets/images/thumbnail-kospi-lighthouse.svg",
     "alt": "국내 주식시장과 공시 숫자를 보여주는 일러스트",
     "url": "/posts/2026-11-29-korean-stock-cashflow-disclosure-check.html"
+  },
+  {
+    "date": "2026-11-28T09:00:00+09:00",
+    "category": "기타 재테크 · 절세",
+    "categories": [
+      "절세",
+      "연금",
+      "재테크"
+    ],
+    "title": "연말 절세, 900만원부터 넣기 전에 생활비부터 계산하세요",
+    "excerpt": "국세청 기준 연금계좌 세액공제 한도와 연말 현금흐름 점검 순서를 정리합니다.",
+    "image": "/assets/images/thumbnail-pension-clock.svg",
+    "alt": "연금과 절세 계획을 표현한 시계 일러스트",
+    "url": "/posts/2026-11-28-pension-tax-credit-cashflow-check.html"
   },
   {
     "date": "2026-11-27T15:25:56.074904+09:00",
