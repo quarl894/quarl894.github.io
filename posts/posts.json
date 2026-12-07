@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-07T09:00:00+09:00",
+    "category": "기타 재테크 · 절세",
+    "categories": [
+      "절세",
+      "연금",
+      "현금흐름"
+    ],
+    "title": "연말 절세, 900만원보다 먼저 비상자금부터 계산하세요",
+    "excerpt": "국세청 기준 연금계좌 세액공제 한도와 연말 현금흐름 점검 순서를 정리합니다.",
+    "image": "/assets/images/thumbnail-pension-clock.svg",
+    "alt": "연금과 절세 계획을 표현한 시계 일러스트",
+    "url": "/posts/2026-12-07-year-end-pension-cashflow-check.html"
+  },
+  {
+    "date": "2026-12-07T09:00:00+09:00",
+    "category": "해외주식 · 나스닥",
+    "categories": [
+      "해외주식",
+      "나스닥",
+      "투자"
+    ],
+    "title": "나스닥100 조정 구간, 가격보다 먼저 AI 부채를 보세요",
+    "excerpt": "나스닥100 공식 이력과 미 연준 금융안정 자료를 바탕으로 조정 구간의 위험을 점검합니다.",
+    "image": "/assets/images/thumbnail-nasdaq-chip.svg",
+    "alt": "나스닥 기술주와 반도체 회로 일러스트",
+    "url": "/posts/2026-12-07-nasdaq100-december-risk-check.html"
+  },
+  {
+    "date": "2026-12-07T09:00:00+09:00",
+    "category": "국내주식 · 시장분석",
+    "categories": [
+      "국내주식",
+      "투자",
+      "배당"
+    ],
+    "title": "배당률만 보면 놓칩니다: 12월 국내주식 현금흐름 점검",
+    "excerpt": "연말 배당주를 볼 때 DART 공시에서 영업현금흐름·순차입금·배당성향을 확인하는 방법을 정리합니다.",
+    "image": "/assets/images/thumbnail-kospi-lighthouse.svg",
+    "alt": "국내 주식시장과 공시 숫자를 보여주는 일러스트",
+    "url": "/posts/2026-12-07-korean-stock-dividend-cashflow-check.html"
+  },
+  {
     "date": "2026-12-06T09:00:00+09:00",
     "category": "기타 재테크 · 절세",
     "categories": [
