@@ -4,18 +4,18 @@
 # ---------------------------------------------------------------
 
 # Site
-title: 부자된 짱구 재테크 노트
+title: 부자된 아서 재테크 노트
 subtitle: 숫자로 확인하는 생활 재테크
 description: ISA, 연금저축, ETF를 실제 숫자로 비교하는 개인 재테크 기록
-author: 부자된 짱구
+author: 부자된 아서
 # Support language: de, en, fr-FR, id, ja, ko, pt-BR, pt, ru, zh-Hans, zh-hk, zh-tw
 language: ko
 date_format: '%Y-%m-%d'
 
 # URL
-url:
+url: "https://quarl894.github.io"
 baseurl:
-permalink: /articles/:year-:month/:title
+permalink: /posts/:title.html
 
 paginate: 6
 exclude: [".rvmrc", ".rbenv-version", "README.md", "Rakefile", "changelog.md", "Gemfile", "Gemfile.lock", "README_en.md"]
