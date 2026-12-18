@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-18T09:29:51+09:00",
+    "category": "절세 · 해외주식",
+    "categories": [
+      "절세",
+      "재테크 기초"
+    ],
+    "title": "해외주식 이익만 보고 넘기면 아까운 12월, 손실 종목까지 같이 보는 법",
+    "excerpt": "해외주식 양도차익이 생긴 해에는 같은 해 손실과의 통산, 연 250만 원 기본공제, 지방소득세 포함 22% 세율까지 같이 봐야 합니다. 12월에 확인할 순서와 계산 예시를 정리했습니다.",
+    "image": "/assets/images/nasdaq-volatility-cover.jpg",
+    "alt": "해외주식 시장 흐름과 세금 점검을 떠올리게 하는 금융 사진",
+    "url": "/posts/2026-12-18-overseas-stock-tax-loss-offset-december.html"
+  },
+  {
     "date": "2026-12-16T09:29:51+09:00",
     "category": "절세 · 연금계좌",
     "categories": [
